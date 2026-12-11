@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">CryptoWatch</string>
+    <string name="btn_update">Обновить курс</string>
+    <string name="btn_start_timer">Запустить таймер</string>
+    <string name="btn_stop_timer">Остановить таймер</string>
+    <string name="hint_interval">Интервал (сек)</string>
+    <string name="label_history">История котировок:</string>
+
+    <string-array name="crypto_currencies">
+        <item>BTC</item>
+        <item>ETH</item>
+        <item>SOL</item>
+        <item>TON</item>
+        <item>DOGE</item>
+    </string-array>
+
+    <string-array name="fiat_currencies">
+        <item>USD</item>
+        <item>EUR</item>
+        <item>RUB</item>
+        <item>JPY</item>
+        <item>GBP</item>
+    </string-array>
+</resources>
